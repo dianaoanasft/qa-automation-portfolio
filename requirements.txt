@@ -1,0 +1,15 @@
+# --- Core test frameworks ---
+pytest==9.1.1                 # Test runner: discovery, fixtures, assertions, markers
+playwright==1.60.0            # Browser automation engine (drives real Chromium/Firefox/WebKit)
+
+# --- API testing ---
+requests==2.34.2              # HTTP client used by our API test client
+
+# --- Reporting ---
+pytest-html==4.2.0            # Generates a self-contained HTML report after a test run
+
+# --- Config / environment ---
+python-dotenv==1.2.2          # Loads variables from a local .env file into os.environ
+
+# --- Schema / data validation (used in API tests) ---
+jsonschema==4.26.0            # Validates API JSON responses against a defined schema

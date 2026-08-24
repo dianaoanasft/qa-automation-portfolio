@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Pytest / test artifacts
+.pytest_cache/
+report.html
+test-results/
+playwright-report/
+screenshots/
+videos/
+traces/
+
+# Environment secrets
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
