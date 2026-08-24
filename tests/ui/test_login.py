@@ -3,6 +3,7 @@ import pytest
 from config.config import config
 from pages.login_page import LoginPage
 
+
 @pytest.mark.ui
 @pytest.mark.smoke
 def test_successful_login_redirects_to_inventory_page(page):

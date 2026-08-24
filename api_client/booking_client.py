@@ -1,5 +1,7 @@
 from typing import Any
+
 import requests
+
 
 class BookingClient:
     def __init__(self, base_url: str):

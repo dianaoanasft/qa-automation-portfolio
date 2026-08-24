@@ -13,3 +13,5 @@ python-dotenv==1.2.2          # Loads variables from a local .env file into os.e
 
 # --- Schema / data validation (used in API tests) ---
 jsonschema==4.26.0            # Validates API JSON responses against a defined schema
+
+ruff==0.15.16                 # Fast Python linter — style, unused imports, common bugs

@@ -3,8 +3,10 @@ API tests for Restful Booker authentication.
 """
 import pytest
 import requests
+
 from api_client.booking_client import BookingClient
 from config.config import config
+
 
 @pytest.mark.api
 @pytest.mark.smoke

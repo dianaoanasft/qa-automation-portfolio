@@ -1,5 +1,6 @@
 """
-API tests for Restful Booker's /booking endpoints: create, read, update, delete, and response schema validation.
+API tests for Restful Booker's /booking endpoints: create, read, update,
+delete, and response schema validation.
 """
 import pytest
 import requests
