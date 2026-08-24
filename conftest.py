@@ -11,5 +11,4 @@ def pytest_addoption(parser: pytest.Parser) -> None:
 
 @pytest.fixture(scope="session")
 def headed(request: pytest.FixtureRequest) -> bool:
-    """Exposes the --headed CLI flag as a fixture other fixtures can depend on."""
     return request.config.getoption("--headed")

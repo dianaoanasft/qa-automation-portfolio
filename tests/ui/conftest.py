@@ -16,11 +16,6 @@ def playwright_instance():
 def browser(playwright_instance: Playwright, headed: bool) -> Browser:
     """
     Launches a single Chromium process for the entire test session.
-
-    Session scope matters here for speed: launching a browser process takes
-    roughly 300-500ms, which would add up fast if every one of dozens of
-    tests paid that cost. Instead we launch once and give each test its own
-    lightweight `context` (see below) for isolation.
     """
     launch_headless = False if headed else config.HEADLESS
     browser = playwright_instance.chromium.launch(headless=launch_headless)
@@ -33,9 +28,7 @@ def context(browser: Browser) -> BrowserContext:
     """
     A fresh browser context (cookies, local storage, cache all empty) for
     every test — the Playwright equivalent of opening a new incognito
-    window. This is what actually gives us test isolation: two tests can
-    run back-to-back on the same `browser` without one test's login session
-    leaking into the next test.
+    window.
     """
     context = browser.new_context(viewport={"width": 1366, "height": 768})
     yield context
