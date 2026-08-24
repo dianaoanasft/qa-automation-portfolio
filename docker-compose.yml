@@ -1,0 +1,10 @@
+services:
+  tests:
+    build: .
+    container_name: qa-automation-tests
+    environment:
+      - HEADLESS=true
+    volumes:
+      # Copies the HTML report out of the container and onto the host so it's viewable after the container exits, without needing `docker cp`.
+      - ./reports:/app/reports
+    command: pytest -v --html=reports/report.html --self-contained-html
