@@ -26,27 +26,29 @@ This repo is a practical showcase of automated testing skills, built against two
 | Containerization | Docker / Docker Compose |
 
 ## Project structure
+```
 qa-automation-portfolio/
-├── .github/workflows/ci.yml # CI pipeline: parallel API + UI jobs
-├── pages/ # Page Object Model
-│ ├── base_page.py
-│ ├── login_page.py
-│ ├── inventory_page.py
-│ ├── cart_page.py
-│ └── checkout_page.py
+├── .github/workflows/ci.yml   # CI pipeline: parallel API + UI jobs
+├── pages/                      # Page Object Model
+│   ├── base_page.py
+│   ├── login_page.py
+│   ├── inventory_page.py
+│   ├── cart_page.py
+│   └── checkout_page.py
 ├── api_client/
-│ └── booking_client.py # Thin HTTP client wrapping the Restful Booker API
+│   └── booking_client.py       # Thin HTTP client wrapping the Restful Booker API
 ├── config/
-│ └── config.py # Centralised, environment-driven configuration
+│   └── config.py                # Centralised, environment-driven configuration
 ├── tests/
-│ ├── ui/ # Playwright fixtures + UI test suite
-│ └── api/ # API client fixture + API test suite
-├── conftest.py # Shared root-level pytest config (--headed flag)
+│   ├── ui/                      # Playwright fixtures + UI test suite
+│   └── api/                      # API client fixture + API test suite
+├── conftest.py                   # Shared root-level pytest config (--headed flag)
 ├── pytest.ini
 ├── requirements.txt
 ├── Dockerfile
 ├── docker-compose.yml
-└── .env
+└── .env.example
+```
 
 ## Architecture notes
 
